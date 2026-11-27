@@ -6,6 +6,8 @@ import StitchedButton from "../../StitchedButton";
 export default async function OrderDetail({ params }) {
   const { id } = await params;
 
+  console.log("Order page for", id);
+
   const order = orders.find(
     (item) => item.id === Number(id)
   );
