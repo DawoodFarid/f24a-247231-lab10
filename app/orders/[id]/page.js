@@ -1,6 +1,7 @@
 
 import orders from "../../orders";
 import { notFound } from "next/navigation";
+import StitchedButton from "../../StitchedButton";
 
 export default async function OrderDetail({ params }) {
   const { id } = await params;
@@ -22,7 +23,7 @@ export default async function OrderDetail({ params }) {
       <p>Price: Rs. {order.price}</p>
       <p>Due: {order.due}</p>
 
-      <p>Not stitched</p>
+      <StitchedButton />
     </div>
   );
 }
